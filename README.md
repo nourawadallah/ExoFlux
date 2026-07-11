@@ -16,5 +16,3 @@ The latest iteration of the 1D-CNN model has achieved the following metrics on t
 * Accuracy : 0.8744
 * ROC-AUC : 0.9193
 * PR-AUC : 0.9438
-
-Note: As this project is actively being developed, all metrics and implementations are subject to change.
