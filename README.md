@@ -8,6 +8,3 @@ ExoFlux is an exoplanet detection pipeline that analyses stellar light curves fo
 
 ## Dataset
 [Exoplanet Detection Dataset](https://www.kaggle.com/datasets/ronaldkroening/exoplanet-detection-dataset) on Kaggle, containing Kepler light curves.
-
-## Built with
-Python, NumPy, pandas, SciPy, Astropy, Matplotlib and joblib.
