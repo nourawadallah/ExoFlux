@@ -1,18 +1,13 @@
 # ExoFlux
 
-Status: Under Development
+**Status:** Under development
 
-ExoFlux is an exoplanet detection pipeline designed to analyse stellar light curves for planetary transits. The project utilises deep learning to identify the subtle dipping of a star's brightness caused by an orbiting planet passing in front of it. The project is currently active and in an ongoing development phase.
+ExoFlux is an exoplanet detection pipeline that analyses stellar light curves for planetary transits: the slight dimming of a star when a planet passes in front of it.
+
+![Planet vs no planet](assets/planet_comparison.png)
 
 ## Dataset
+[Exoplanet Detection Dataset](https://www.kaggle.com/datasets/ronaldkroening/exoplanet-detection-dataset) on Kaggle, containing Kepler light curves.
 
-The project utilises the Kepler Exoplanet Detection Dataset from Kaggle to analyse stellar light curves for planetary transits:
-https://www.kaggle.com/datasets/ronaldkroening/exoplanet-detection-dataset
-
-## Current Performance
-
-The latest iteration of the 1D-CNN model has achieved the following metrics on the evaluation dataset:
-
-* Accuracy : 0.8744
-* ROC-AUC : 0.9193
-* PR-AUC : 0.9438
+## Built with
+Python, NumPy, pandas, SciPy, Astropy, Matplotlib and joblib.
